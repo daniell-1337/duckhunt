@@ -1,0 +1,10 @@
+build/
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.dll
+*.so
+*.dylib
+duckhunt
