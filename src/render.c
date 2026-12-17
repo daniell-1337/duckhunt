@@ -19,6 +19,7 @@ void render_init(void) {
 	SetTextureFilter(canvas.texture, TEXTURE_FILTER_POINT);
 
 	assets.background = load_tex("assets/background.png");
+	assets.duck = load_tex("assets/ducks_spritesheet.png");
 }
 
 void render_begin(void) {
@@ -44,6 +45,7 @@ void render_end(void) {
 
 void render_close(void) {
 	UnloadTexture(assets.background);
+	UnloadTexture(assets.duck);
 	UnloadRenderTexture(canvas);
 }
 

@@ -1,14 +1,16 @@
 #include "game.h"
 #include "render.h"
 #include "input.h"
+#include "duck.h"
 
-static Texture2D background;
+static Duck duck;
 
 void game_init(void) {
-
+	duck_init(&duck, (Vector2) { WIN_WIDTH * 0.5f, WIN_HEIGHT * 0.4f});
 }
 
 void game_update(float dt) {
+	duck_update(&duck, dt);
 	if (input_shoot_pressed()) {
 		Vector2 pos = input_mouse_pos();
 		TraceLog(LOG_INFO, "X: %.1f, Y: %.1f", pos.x, pos.y);
@@ -18,9 +20,10 @@ void game_update(float dt) {
 void game_draw(void) {
 	render_begin();
 		DrawTexture(render_get_assets()->background, 0, 0, WHITE);
+		duck_draw(&duck);
 	render_end();
 }
 
 void game_close(void) {
-    UnloadTexture(background);
+
 }
