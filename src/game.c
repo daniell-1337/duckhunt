@@ -3,9 +3,15 @@
 #include "input.h"
 #include "duck.h"
 
+static GameState state;
 static Duck duck;
 
+void game_set_state(GameState state) {
+	state = state;
+}
+
 void game_init(void) {
+	state = STATE_PLAYING;
 	duck_init(&duck, (Vector2) { WIN_WIDTH * 0.5f, WIN_HEIGHT * 0.4f});
 }
 

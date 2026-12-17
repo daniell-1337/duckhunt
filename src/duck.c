@@ -1,7 +1,7 @@
 #include  "duck.h"
 #include "render.h"
 
-#define DUCK_COLS 11
+#define DUCK_COLS 13
 #define DUCK_ROWS 3
 #define DUCK_FLY_START 0
 #define DUCK_FLY_FRAMES 3
