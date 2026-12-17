@@ -5,6 +5,7 @@
 
 int main(void) {
 	InitWindow(WIN_WIDTH * SCALE, WIN_HEIGHT * SCALE, "duckhunt");
+	SexExitKey(KEY_NULL); // bo pod esc bedzie pauza
 	SetTargetFPS(60);
 
 	render_init();

@@ -47,15 +47,6 @@ void render_close(void) {
 	UnloadRenderTexture(canvas);
 }
 
-Vector2 render_get_mouse_pos(void) {
-	Vector2 mousePos = GetMousePosition();
-	Vector2 pos = {
-		mousePos.x * ((float)WIN_WIDTH / GetScreenWidth()),
-		mousePos.y * ((float)WIN_HEIGHT / GetScreenHeight())
-	};
-	return pos;
-}
-
 const Assets *render_get_assets(void) {
 	return &assets;
 }

@@ -18,8 +18,6 @@ void render_begin(void);
 void render_end(void);
 void render_close(void);
 
-Vector2 render_get_mouse_pos(void);
-
 const Assets *render_get_assets(void);
 
 
