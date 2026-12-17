@@ -1,7 +1,7 @@
 #include "input.h"
 #include "render.h"
 
-Vector2 render_get_mouse_pos(void) {
+Vector2 input_mouse_pos(void) {
 	Vector2 mousePos = GetMousePosition();
 	Vector2 pos = {
 		mousePos.x * ((float)WIN_WIDTH / GetScreenWidth()),
