@@ -11,7 +11,8 @@ int main(void) {
 	game_init();
 
 	while(!WindowShouldClose()) {
-		game_update();
+		float dt = GetFrameTime();
+		game_update(dt);
 		game_draw();
 	}
 

@@ -12,8 +12,10 @@ void game_init(void) {
     SetTextureFilter(background, TEXTURE_FILTER_POINT);
 }
 
-void game_update(void) {
+void game_update(float dt) {
 	// klatka gry
+	Vector2 mouse = render_get_mouse_pos();
+	TraceLog(LOG_INFO, "Mouse: x=%.1f, y=%.1f", mouse.x, mouse.y);
 }
 
 void game_draw(void) {
