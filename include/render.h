@@ -9,6 +9,7 @@
 typedef struct {
     Texture2D background;
     Texture2D duck;
+    Texture2D crosshair;
     // tu dajecie tekstury jakies np
     // Texture2D duck;
     // Texture2D dog;

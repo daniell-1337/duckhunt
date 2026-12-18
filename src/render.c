@@ -20,6 +20,7 @@ void render_init(void) {
 
 	assets.background = load_tex("assets/background.png");
 	assets.duck = load_tex("assets/ducks_spritesheet.png");
+	assets.crosshair = load_tex("assets/crosshair.png");
 }
 
 void render_begin(void) {
@@ -46,6 +47,7 @@ void render_end(void) {
 void render_close(void) {
 	UnloadTexture(assets.background);
 	UnloadTexture(assets.duck);
+	UnloadTexture(assets.crosshair);
 	UnloadRenderTexture(canvas);
 }
 

@@ -1,7 +1,7 @@
 #include "game.h"
 #include "render.h"
 
-#define SCALE 2
+#define SCALE 3
 
 int main(void) {
 	InitWindow(WIN_WIDTH * SCALE, WIN_HEIGHT * SCALE, "duckhunt");
