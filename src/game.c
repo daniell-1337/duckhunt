@@ -22,15 +22,16 @@ void game_set_state(GameState state) {
 
 void game_init(void) {
 	state = STATE_PLAYING;
-	duck_init(&duck, (Vector2) { WIN_WIDTH * 0.5f, WIN_HEIGHT * 0.4f});
+	duck_init(&duck, (Vector2) { WIN_WIDTH * 0.5f, WIN_HEIGHT * 0.4f}, (Vector2) {100.0f, 100.0f});
 	HideCursor();
 }
 
 void game_update(float dt) {
 	duck_update(&duck, dt);
 	if (input_shoot_pressed()) {
-		Vector2 pos = input_mouse_pos();
-		TraceLog(LOG_INFO, "X: %.1f, Y: %.1f", pos.x, pos.y);
+		if (duck_hit(&duck, input_mouse_pos())) {
+			TraceLog(LOG_INFO, "HIT!");
+		}
 	}
 }
 
